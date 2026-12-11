@@ -1,0 +1,1336 @@
+{
+  "projectId": "12634892834737080678",
+  "designSystemAsset": "assets/17263626498505592417",
+  "screens": [
+    {
+      "id": "6c52f3869f93423b861c86e23a5d0f63",
+      "name": "projects/12634892834737080678/screens/6c52f3869f93423b861c86e23a5d0f63",
+      "title": "Animated SVG",
+      "deviceType": null,
+      "width": "512",
+      "height": "512",
+      "theme": {},
+      "designSystem": {
+        "name": "assets/17263626498505592417",
+        "designSystem": {
+          "displayName": "Decor Handicraft",
+          "styleGuidelines": "## Brand & Style\n\n**Decor Handicraft \u2014 Project Year 3000 Ultra** is a mobile-first, native luxury shopping experience for bespoke handcrafted decor. The aesthetic blends **Luxury Minimalism** with **Glassmorphism**, evoking quiet opulence, tactile warmth, and effortless exclusivity.\n\n- **Target Audience:** Discerning collectors and interior connoisseurs seeking artisanal, high-craft decor pieces.\n- **Experience Principles:** Frictionless browsing with zero total product counts, no customer login barriers, direct WhatsApp concierge (+917310646809), and seamless currency switching (USD `$` default with INR `\u20b9` toggle).\n\n## Layout & Spacing\n\nA **mobile-first fluid grid** designed for thumb-friendly, one-handed luxury browsing:\n\n- **Mobile (< 768px):** 4-column fluid grid with `16px` (`1rem`) gutters and `20px` (`1.25rem`) outer margins. Edge-to-edge swipeable product galleries break out of the margin for full-bleed immersion.\n- **Tablet & Desktop (>= 768px):** Expands to an 8-column or 12-column centered layout with generous breathing room (`2rem`+ section spacing) while preserving the native app feel.\n- **Bottom Clearance:** All scrollable views include sufficient bottom padding to clear the floating bottom dock.\n\n## Elevation & Depth\n\nDepth is conveyed through **Glassmorphism** and **Tonal Layering** rather than heavy drop shadows:\n\n- **Frosted Obsidian Glass:** Top navigation bars, floating bottom docks, and quick-action overlays use semi-transparent Obsidian Black (`rgba(8, 8, 8, 0.72)`) with `backdrop-filter: blur(20px)` and a subtle `1px` Champagne Gold or Graphite hairline border (`rgba(201, 169, 110, 0.16)`).\n- **Tonal Surfaces:** Cards and bottom sheets step up from Obsidian Black (`#080808`) to Graphite Charcoal (`#292725`) for clear visual separation.\n\n## Components\n\n- **Floating Bottom Dock:** Frosted obsidian glass pill anchored above the safe area, housing core navigation and the WhatsApp Concierge quick-action.\n- **Swipeable Edge-to-Edge Galleries:** Full-bleed horizontal carousels with subtle Champagne Gold pagination indicators and zero clutter.\n- **Thumb-Friendly Bottom Sheets:** Used for currency switching (USD `$` / INR `\u20b9`), product inquiries, and filter selections, featuring a subtle drag handle and Graphite Charcoal (`#292725`) surface.\n- **Buttons:** Primary actions use Royal Champagne Gold (`#C9A96E`) fill with Obsidian Black (`#080808`) text; secondary actions use frosted glass with a `1px` Champagne Gold outline.\n- **Cards:** Minimalist product cards with high-resolution imagery, `Playfair Display` title, and `Manrope` tabular price\u2014omitting total product counts or login prompts.\n- **Chips & Toggles:** Compact pill toggles for currency (`$ USD` / `\u20b9 INR`) and category filtering, highlighted with Champagne Gold when active.",
+          "theme": {
+            "colorMode": "DARK",
+            "font": "PLAYFAIR_DISPLAY",
+            "roundness": "ROUND_EIGHT",
+            "customColor": "#c9a96e",
+            "headlineFont": "PLAYFAIR_DISPLAY",
+            "bodyFont": "MANROPE",
+            "labelFont": "MANROPE",
+            "namedColors": {
+              "outline": "#998f81",
+              "surface_bright": "#3a3939",
+              "surface_container_highest": "#353534",
+              "on_tertiary_fixed_variant": "#494640",
+              "on_secondary_fixed": "#2e1500",
+              "primary_fixed_dim": "#e4c285",
+              "on_tertiary_container": "#44413b",
+              "surface_tint": "#e4c285",
+              "on_primary_fixed": "#261900",
+              "primary_container": "#c9a96e",
+              "surface_container": "#201f1f",
+              "secondary_container": "#7a4100",
+              "surface_container_low": "#1c1b1b",
+              "on_secondary": "#4d2700",
+              "outline_variant": "#4d463a",
+              "background": "#131313",
+              "surface": "#131313",
+              "on_secondary_container": "#ffb270",
+              "surface_dim": "#131313",
+              "secondary_fixed_dim": "#ffb77b",
+              "on_surface_variant": "#d0c5b5",
+              "inverse_surface": "#e5e2e1",
+              "tertiary_container": "#b2ada5",
+              "on_primary": "#412d00",
+              "primary": "#e6c487",
+              "on_primary_fixed_variant": "#5a4312",
+              "tertiary": "#cec8c0",
+              "error": "#ffb4ab",
+              "on_primary_container": "#543d0c",
+              "secondary_fixed": "#ffdcc2",
+              "surface_variant": "#353534",
+              "surface_container_high": "#2a2a2a",
+              "on_error": "#690005",
+              "on_tertiary": "#32302a",
+              "on_secondary_fixed_variant": "#6d3a00",
+              "secondary": "#ffb77b",
+              "primary_fixed": "#ffdea4",
+              "surface_container_lowest": "#0e0e0e",
+              "tertiary_fixed": "#e7e2d9",
+              "on_error_container": "#ffdad6",
+              "inverse_on_surface": "#313030",
+              "error_container": "#93000a",
+              "inverse_primary": "#745a27",
+              "on_tertiary_fixed": "#1d1b16",
+              "on_background": "#e5e2e1",
+              "on_surface": "#e5e2e1",
+              "tertiary_fixed_dim": "#cbc6bd"
+            },
+            "colorVariant": "FIDELITY",
+            "overridePrimaryColor": "#c9a96e",
+            "overrideSecondaryColor": "#b87333",
+            "overrideTertiaryColor": "#f5efe6",
+            "overrideNeutralColor": "#080808",
+            "spacingScale": 2,
+            "typography": {
+              "display-lg-mobile": {
+                "fontFamily": "Playfair Display",
+                "fontSize": "32px",
+                "fontWeight": "600",
+                "lineHeight": "40px",
+                "letterSpacing": "-0.02em"
+              },
+              "label-lg": {
+                "fontFamily": "Manrope",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "lineHeight": "20px",
+                "letterSpacing": "0.02em"
+              },
+              "body-md": {
+                "fontFamily": "Manrope",
+                "fontSize": "14px",
+                "fontWeight": "400",
+                "lineHeight": "20px"
+              },
+              "label-md": {
+                "fontFamily": "Manrope",
+                "fontSize": "12px",
+                "fontWeight": "500",
+                "lineHeight": "16px",
+                "letterSpacing": "0.04em"
+              },
+              "body-lg": {
+                "fontFamily": "Manrope",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px"
+              },
+              "headline-sm": {
+                "fontFamily": "Playfair Display",
+                "fontSize": "20px",
+                "fontWeight": "500",
+                "lineHeight": "28px"
+              },
+              "label-sm": {
+                "fontFamily": "Manrope",
+                "fontSize": "11px",
+                "fontWeight": "500",
+                "lineHeight": "14px",
+                "letterSpacing": "0.05em"
+              },
+              "display-lg": {
+                "fontFamily": "Playfair Display",
+                "fontSize": "48px",
+                "fontWeight": "600",
+                "lineHeight": "56px",
+                "letterSpacing": "-0.02em"
+              },
+              "title-lg": {
+                "fontFamily": "Manrope",
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+              },
+              "headline-lg": {
+                "fontFamily": "Playfair Display",
+                "fontSize": "32px",
+                "fontWeight": "500",
+                "lineHeight": "40px",
+                "letterSpacing": "-0.01em"
+              },
+              "title-md": {
+                "fontFamily": "Manrope",
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "lineHeight": "22px"
+              },
+              "headline-md": {
+                "fontFamily": "Playfair Display",
+                "fontSize": "24px",
+                "fontWeight": "500",
+                "lineHeight": "32px"
+              }
+            },
+            "spacing": {
+              "space-xl": "2rem",
+              "space-xs": "0.25rem",
+              "margin": "1.25rem",
+              "gutter": "1rem",
+              "space-md": "1rem",
+              "space-sm": "0.5rem",
+              "space-lg": "1.5rem"
+            },
+            "headlineFontFamily": "Playfair Display",
+            "bodyFontFamily": "Manrope",
+            "labelFontFamily": "Manrope"
+          }
+        },
+        "version": "2"
+      }
+    },
+    {
+      "id": "e2d182ff9b2c4cc994977da6cdca6df5",
+      "name": "projects/12634892834737080678/screens/e2d182ff9b2c4cc994977da6cdca6df5",
+      "title": "Dramatically lit sculptural hammered brass bowl floating in obsidian black (#080808) studio darkness, volumetric champagne gold (#C9A96E) rim lighting, ultra-luxury futuristic Year-3000 museum-grade product photography, crisp metallic reflections, minimalist dark void background, no text",
+      "deviceType": null,
+      "width": "896",
+      "height": "1200",
+      "theme": {},
+      "designSystem": {
+        "name": "assets/17263626498505592417",
+        "designSystem": {
+          "displayName": "Decor Handicraft",
+          "styleGuidelines": "## Brand & Style\n\n**Decor Handicraft \u2014 Project Year 3000 Ultra** is a mobile-first, native luxury shopping experience for bespoke handcrafted decor. The aesthetic blends **Luxury Minimalism** with **Glassmorphism**, evoking quiet opulence, tactile warmth, and effortless exclusivity.\n\n- **Target Audience:** Discerning collectors and interior connoisseurs seeking artisanal, high-craft decor pieces.\n- **Experience Principles:** Frictionless browsing with zero total product counts, no customer login barriers, direct WhatsApp concierge (+917310646809), and seamless currency switching (USD `$` default with INR `\u20b9` toggle).\n\n## Layout & Spacing\n\nA **mobile-first fluid grid** designed for thumb-friendly, one-handed luxury browsing:\n\n- **Mobile (< 768px):** 4-column fluid grid with `16px` (`1rem`) gutters and `20px` (`1.25rem`) outer margins. Edge-to-edge swipeable product galleries break out of the margin for full-bleed immersion.\n- **Tablet & Desktop (>= 768px):** Expands to an 8-column or 12-column centered layout with generous breathing room (`2rem`+ section spacing) while preserving the native app feel.\n- **Bottom Clearance:** All scrollable views include sufficient bottom padding to clear the floating bottom dock.\n\n## Elevation & Depth\n\nDepth is conveyed through **Glassmorphism** and **Tonal Layering** rather than heavy drop shadows:\n\n- **Frosted Obsidian Glass:** Top navigation bars, floating bottom docks, and quick-action overlays use semi-transparent Obsidian Black (`rgba(8, 8, 8, 0.72)`) with `backdrop-filter: blur(20px)` and a subtle `1px` Champagne Gold or Graphite hairline border (`rgba(201, 169, 110, 0.16)`).\n- **Tonal Surfaces:** Cards and bottom sheets step up from Obsidian Black (`#080808`) to Graphite Charcoal (`#292725`) for clear visual separation.\n\n## Components\n\n- **Floating Bottom Dock:** Frosted obsidian glass pill anchored above the safe area, housing core navigation and the WhatsApp Concierge quick-action.\n- **Swipeable Edge-to-Edge Galleries:** Full-bleed horizontal carousels with subtle Champagne Gold pagination indicators and zero clutter.\n- **Thumb-Friendly Bottom Sheets:** Used for currency switching (USD `$` / INR `\u20b9`), product inquiries, and filter selections, featuring a subtle drag handle and Graphite Charcoal (`#292725`) surface.\n- **Buttons:** Primary actions use Royal Champagne Gold (`#C9A96E`) fill with Obsidian Black (`#080808`) text; secondary actions use frosted glass with a `1px` Champagne Gold outline.\n- **Cards:** Minimalist product cards with high-resolution imagery, `Playfair Display` title, and `Manrope` tabular price\u2014omitting total product counts or login prompts.\n- **Chips & Toggles:** Compact pill toggles for currency (`$ USD` / `\u20b9 INR`) and category filtering, highlighted with Champagne Gold when active.",
+          "theme": {
+            "colorMode": "DARK",
+            "font": "PLAYFAIR_DISPLAY",
+            "roundness": "ROUND_EIGHT",
+            "customColor": "#c9a96e",
+            "headlineFont": "PLAYFAIR_DISPLAY",
+            "bodyFont": "MANROPE",
+            "labelFont": "MANROPE",
+            "namedColors": {
+              "outline": "#998f81",
+              "on_primary_container": "#543d0c",
+              "inverse_on_surface": "#313030",
+              "secondary_container": "#7a4100",
+              "on_error_container": "#ffdad6",
+              "on_primary_fixed": "#261900",
+              "on_primary": "#412d00",
+              "error_container": "#93000a",
+              "surface_container_high": "#2a2a2a",
+              "tertiary_fixed_dim": "#cbc6bd",
+              "on_tertiary_fixed": "#1d1b16",
+              "on_secondary_fixed_variant": "#6d3a00",
+              "tertiary_fixed": "#e7e2d9",
+              "inverse_primary": "#745a27",
+              "secondary": "#ffb77b",
+              "tertiary": "#cec8c0",
+              "surface": "#131313",
+              "on_primary_fixed_variant": "#5a4312",
+              "primary": "#e6c487",
+              "surface_dim": "#131313",
+              "error": "#ffb4ab",
+              "secondary_fixed_dim": "#ffb77b",
+              "background": "#131313",
+              "on_tertiary": "#32302a",
+              "tertiary_container": "#b2ada5",
+              "on_surface_variant": "#d0c5b5",
+              "on_background": "#e5e2e1",
+              "on_tertiary_container": "#44413b",
+              "inverse_surface": "#e5e2e1",
+              "secondary_fixed": "#ffdcc2",
+              "surface_variant": "#353534",
+              "surface_container_lowest": "#0e0e0e",
+              "on_surface": "#e5e2e1",
+              "surface_container_low": "#1c1b1b",
+              "on_secondary_fixed": "#2e1500",
+              "on_tertiary_fixed_variant": "#494640",
+              "surface_container_highest": "#353534",
+              "primary_fixed": "#ffdea4",
+              "on_secondary": "#4d2700",
+              "primary_fixed_dim": "#e4c285",
+              "primary_container": "#c9a96e",
+              "surface_container": "#201f1f",
+              "on_secondary_container": "#ffb270",
+              "surface_bright": "#3a3939",
+              "on_error": "#690005",
+              "surface_tint": "#e4c285",
+              "outline_variant": "#4d463a"
+            },
+            "colorVariant": "FIDELITY",
+            "overridePrimaryColor": "#c9a96e",
+            "overrideSecondaryColor": "#b87333",
+            "overrideTertiaryColor": "#f5efe6",
+            "overrideNeutralColor": "#080808",
+            "spacingScale": 2,
+            "typography": {
+              "headline-sm": {
+                "fontFamily": "Playfair Display",
+                "fontSize": "20px",
+                "fontWeight": "500",
+                "lineHeight": "28px"
+              },
+              "body-md": {
+                "fontFamily": "Manrope",
+                "fontSize": "14px",
+                "fontWeight": "400",
+                "lineHeight": "20px"
+              },
+              "title-md": {
+                "fontFamily": "Manrope",
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "lineHeight": "22px"
+              },
+              "display-lg": {
+                "fontFamily": "Playfair Display",
+                "fontSize": "48px",
+                "fontWeight": "600",
+                "lineHeight": "56px",
+                "letterSpacing": "-0.02em"
+              },
+              "display-lg-mobile": {
+                "fontFamily": "Playfair Display",
+                "fontSize": "32px",
+                "fontWeight": "600",
+                "lineHeight": "40px",
+                "letterSpacing": "-0.02em"
+              },
+              "body-lg": {
+                "fontFamily": "Manrope",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px"
+              },
+              "title-lg": {
+                "fontFamily": "Manrope",
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+              },
+              "label-md": {
+                "fontFamily": "Manrope",
+                "fontSize": "12px",
+                "fontWeight": "500",
+                "lineHeight": "16px",
+                "letterSpacing": "0.04em"
+              },
+              "headline-md": {
+                "fontFamily": "Playfair Display",
+                "fontSize": "24px",
+                "fontWeight": "500",
+                "lineHeight": "32px"
+              },
+              "label-sm": {
+                "fontFamily": "Manrope",
+                "fontSize": "11px",
+                "fontWeight": "500",
+                "lineHeight": "14px",
+                "letterSpacing": "0.05em"
+              },
+              "headline-lg": {
+                "fontFamily": "Playfair Display",
+                "fontSize": "32px",
+                "fontWeight": "500",
+                "lineHeight": "40px",
+                "letterSpacing": "-0.01em"
+              },
+              "label-lg": {
+                "fontFamily": "Manrope",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "lineHeight": "20px",
+                "letterSpacing": "0.02em"
+              }
+            },
+            "spacing": {
+              "gutter": "1rem",
+              "space-md": "1rem",
+              "space-sm": "0.5rem",
+              "space-lg": "1.5rem",
+              "margin": "1.25rem",
+              "space-xl": "2rem",
+              "space-xs": "0.25rem"
+            },
+            "headlineFontFamily": "Playfair Display",
+            "bodyFontFamily": "Manrope",
+            "labelFontFamily": "Manrope"
+          }
+        },
+        "version": "2"
+      }
+    },
+    {
+      "id": "0db218d80e3c4e4e8bc027e7a4285696",
+      "name": "projects/12634892834737080678/screens/0db218d80e3c4e4e8bc027e7a4285696",
+      "title": "DECOR HANDICRAFT \u2014 Mobile Homepage",
+      "deviceType": "MOBILE",
+      "width": "780",
+      "height": "4138",
+      "theme": {
+        "colorMode": "DARK",
+        "font": "PLAYFAIR_DISPLAY",
+        "roundness": "ROUND_EIGHT",
+        "customColor": "#c9a96e",
+        "headlineFont": "PLAYFAIR_DISPLAY",
+        "bodyFont": "MANROPE",
+        "labelFont": "MANROPE",
+        "namedColors": {
+          "on_tertiary_fixed_variant": "#494640",
+          "surface_container_highest": "#353534",
+          "surface_container_lowest": "#0e0e0e",
+          "on_primary_container": "#543d0c",
+          "tertiary_container": "#b2ada5",
+          "error_container": "#93000a",
+          "on_surface_variant": "#d0c5b5",
+          "inverse_primary": "#745a27",
+          "surface_bright": "#3a3939",
+          "on_background": "#e5e2e1",
+          "on_surface": "#e5e2e1",
+          "surface_tint": "#e4c285",
+          "on_error": "#690005",
+          "surface_container_high": "#2a2a2a",
+          "primary_fixed_dim": "#e4c285",
+          "surface_container_low": "#1c1b1b",
+          "on_secondary_fixed": "#2e1500",
+          "primary_fixed": "#ffdea4",
+          "surface_container": "#201f1f",
+          "primary_container": "#c9a96e",
+          "on_tertiary_container": "#44413b",
+          "surface_dim": "#131313",
+          "on_primary_fixed": "#261900",
+          "on_secondary": "#4d2700",
+          "secondary": "#ffb77b",
+          "inverse_on_surface": "#313030",
+          "tertiary": "#cec8c0",
+          "background": "#131313",
+          "on_error_container": "#ffdad6",
+          "on_secondary_container": "#ffb270",
+          "inverse_surface": "#e5e2e1",
+          "on_tertiary": "#32302a",
+          "on_tertiary_fixed": "#1d1b16",
+          "on_secondary_fixed_variant": "#6d3a00",
+          "outline": "#998f81",
+          "tertiary_fixed_dim": "#cbc6bd",
+          "surface_variant": "#353534",
+          "secondary_fixed": "#ffdcc2",
+          "secondary_container": "#7a4100",
+          "secondary_fixed_dim": "#ffb77b",
+          "on_primary": "#412d00",
+          "error": "#ffb4ab",
+          "on_primary_fixed_variant": "#5a4312",
+          "surface": "#131313",
+          "outline_variant": "#4d463a",
+          "primary": "#e6c487",
+          "tertiary_fixed": "#e7e2d9"
+        },
+        "colorVariant": "FIDELITY",
+        "overridePrimaryColor": "#c9a96e",
+        "overrideSecondaryColor": "#b87333",
+        "overrideTertiaryColor": "#f5efe6",
+        "overrideNeutralColor": "#080808",
+        "spacingScale": 2,
+        "typography": {
+          "body-lg": {
+            "fontFamily": "Manrope",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px"
+          },
+          "label-lg": {
+            "fontFamily": "Manrope",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "lineHeight": "20px",
+            "letterSpacing": "0.02em"
+          },
+          "headline-lg": {
+            "fontFamily": "Playfair Display",
+            "fontSize": "32px",
+            "fontWeight": "500",
+            "lineHeight": "40px",
+            "letterSpacing": "-0.01em"
+          },
+          "headline-md": {
+            "fontFamily": "Playfair Display",
+            "fontSize": "24px",
+            "fontWeight": "500",
+            "lineHeight": "32px"
+          },
+          "label-sm": {
+            "fontFamily": "Manrope",
+            "fontSize": "11px",
+            "fontWeight": "500",
+            "lineHeight": "14px",
+            "letterSpacing": "0.05em"
+          },
+          "body-md": {
+            "fontFamily": "Manrope",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20px"
+          },
+          "label-md": {
+            "fontFamily": "Manrope",
+            "fontSize": "12px",
+            "fontWeight": "500",
+            "lineHeight": "16px",
+            "letterSpacing": "0.04em"
+          },
+          "display-lg": {
+            "fontFamily": "Playfair Display",
+            "fontSize": "48px",
+            "fontWeight": "600",
+            "lineHeight": "56px",
+            "letterSpacing": "-0.02em"
+          },
+          "title-lg": {
+            "fontFamily": "Manrope",
+            "fontSize": "18px",
+            "fontWeight": "600",
+            "lineHeight": "24px"
+          },
+          "display-lg-mobile": {
+            "fontFamily": "Playfair Display",
+            "fontSize": "32px",
+            "fontWeight": "600",
+            "lineHeight": "40px",
+            "letterSpacing": "-0.02em"
+          },
+          "headline-sm": {
+            "fontFamily": "Playfair Display",
+            "fontSize": "20px",
+            "fontWeight": "500",
+            "lineHeight": "28px"
+          },
+          "title-md": {
+            "fontFamily": "Manrope",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "22px"
+          }
+        },
+        "spacing": {
+          "space-xl": "2rem",
+          "space-xs": "0.25rem",
+          "gutter": "1rem",
+          "space-md": "1rem",
+          "space-sm": "0.5rem",
+          "space-lg": "1.5rem",
+          "margin": "1.25rem"
+        },
+        "headlineFontFamily": "Playfair Display",
+        "bodyFontFamily": "Manrope",
+        "labelFontFamily": "Manrope"
+      },
+      "designSystem": {
+        "name": "assets/17263626498505592417",
+        "designSystem": {
+          "displayName": "Decor Handicraft",
+          "styleGuidelines": "## Brand & Style\n\n**Decor Handicraft \u2014 Project Year 3000 Ultra** is a mobile-first, native luxury shopping experience for bespoke handcrafted decor. The aesthetic blends **Luxury Minimalism** with **Glassmorphism**, evoking quiet opulence, tactile warmth, and effortless exclusivity.\n\n- **Target Audience:** Discerning collectors and interior connoisseurs seeking artisanal, high-craft decor pieces.\n- **Experience Principles:** Frictionless browsing with zero total product counts, no customer login barriers, direct WhatsApp concierge (+917310646809), and seamless currency switching (USD `$` default with INR `\u20b9` toggle).\n\n## Layout & Spacing\n\nA **mobile-first fluid grid** designed for thumb-friendly, one-handed luxury browsing:\n\n- **Mobile (< 768px):** 4-column fluid grid with `16px` (`1rem`) gutters and `20px` (`1.25rem`) outer margins. Edge-to-edge swipeable product galleries break out of the margin for full-bleed immersion.\n- **Tablet & Desktop (>= 768px):** Expands to an 8-column or 12-column centered layout with generous breathing room (`2rem`+ section spacing) while preserving the native app feel.\n- **Bottom Clearance:** All scrollable views include sufficient bottom padding to clear the floating bottom dock.\n\n## Elevation & Depth\n\nDepth is conveyed through **Glassmorphism** and **Tonal Layering** rather than heavy drop shadows:\n\n- **Frosted Obsidian Glass:** Top navigation bars, floating bottom docks, and quick-action overlays use semi-transparent Obsidian Black (`rgba(8, 8, 8, 0.72)`) with `backdrop-filter: blur(20px)` and a subtle `1px` Champagne Gold or Graphite hairline border (`rgba(201, 169, 110, 0.16)`).\n- **Tonal Surfaces:** Cards and bottom sheets step up from Obsidian Black (`#080808`) to Graphite Charcoal (`#292725`) for clear visual separation.\n\n## Components\n\n- **Floating Bottom Dock:** Frosted obsidian glass pill anchored above the safe area, housing core navigation and the WhatsApp Concierge quick-action.\n- **Swipeable Edge-to-Edge Galleries:** Full-bleed horizontal carousels with subtle Champagne Gold pagination indicators and zero clutter.\n- **Thumb-Friendly Bottom Sheets:** Used for currency switching (USD `$` / INR `\u20b9`), product inquiries, and filter selections, featuring a subtle drag handle and Graphite Charcoal (`#292725`) surface.\n- **Buttons:** Primary actions use Royal Champagne Gold (`#C9A96E`) fill with Obsidian Black (`#080808`) text; secondary actions use frosted glass with a `1px` Champagne Gold outline.\n- **Cards:** Minimalist product cards with high-resolution imagery, `Playfair Display` title, and `Manrope` tabular price\u2014omitting total product counts or login prompts.\n- **Chips & Toggles:** Compact pill toggles for currency (`$ USD` / `\u20b9 INR`) and category filtering, highlighted with Champagne Gold when active.",
+          "theme": {
+            "colorMode": "DARK",
+            "font": "PLAYFAIR_DISPLAY",
+            "roundness": "ROUND_EIGHT",
+            "customColor": "#c9a96e",
+            "headlineFont": "PLAYFAIR_DISPLAY",
+            "bodyFont": "MANROPE",
+            "labelFont": "MANROPE",
+            "namedColors": {
+              "on_surface": "#e5e2e1",
+              "on_secondary_container": "#ffb270",
+              "surface_tint": "#e4c285",
+              "surface": "#131313",
+              "on_secondary_fixed_variant": "#6d3a00",
+              "primary": "#e6c487",
+              "inverse_on_surface": "#313030",
+              "on_error_container": "#ffdad6",
+              "on_secondary": "#4d2700",
+              "tertiary_fixed_dim": "#cbc6bd",
+              "tertiary": "#cec8c0",
+              "error_container": "#93000a",
+              "outline": "#998f81",
+              "primary_container": "#c9a96e",
+              "surface_container": "#201f1f",
+              "on_tertiary_fixed_variant": "#494640",
+              "surface_container_highest": "#353534",
+              "surface_bright": "#3a3939",
+              "secondary": "#ffb77b",
+              "on_tertiary_container": "#44413b",
+              "surface_container_lowest": "#0e0e0e",
+              "surface_dim": "#131313",
+              "primary_fixed_dim": "#e4c285",
+              "inverse_primary": "#745a27",
+              "surface_container_low": "#1c1b1b",
+              "on_primary_fixed": "#261900",
+              "on_surface_variant": "#d0c5b5",
+              "tertiary_fixed": "#e7e2d9",
+              "tertiary_container": "#b2ada5",
+              "on_tertiary_fixed": "#1d1b16",
+              "on_error": "#690005",
+              "secondary_container": "#7a4100",
+              "error": "#ffb4ab",
+              "on_primary_container": "#543d0c",
+              "primary_fixed": "#ffdea4",
+              "on_primary": "#412d00",
+              "outline_variant": "#4d463a",
+              "on_tertiary": "#32302a",
+              "on_primary_fixed_variant": "#5a4312",
+              "inverse_surface": "#e5e2e1",
+              "on_background": "#e5e2e1",
+              "surface_container_high": "#2a2a2a",
+              "background": "#131313",
+              "on_secondary_fixed": "#2e1500",
+              "secondary_fixed": "#ffdcc2",
+              "surface_variant": "#353534",
+              "secondary_fixed_dim": "#ffb77b"
+            },
+            "colorVariant": "FIDELITY",
+            "overridePrimaryColor": "#c9a96e",
+            "overrideSecondaryColor": "#b87333",
+            "overrideTertiaryColor": "#f5efe6",
+            "overrideNeutralColor": "#080808",
+            "spacingScale": 2,
+            "typography": {
+              "label-sm": {
+                "fontFamily": "Manrope",
+                "fontSize": "11px",
+                "fontWeight": "500",
+                "lineHeight": "14px",
+                "letterSpacing": "0.05em"
+              },
+              "body-lg": {
+                "fontFamily": "Manrope",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px"
+              },
+              "headline-lg": {
+                "fontFamily": "Playfair Display",
+                "fontSize": "32px",
+                "fontWeight": "500",
+                "lineHeight": "40px",
+                "letterSpacing": "-0.01em"
+              },
+              "label-md": {
+                "fontFamily": "Manrope",
+                "fontSize": "12px",
+                "fontWeight": "500",
+                "lineHeight": "16px",
+                "letterSpacing": "0.04em"
+              },
+              "headline-md": {
+                "fontFamily": "Playfair Display",
+                "fontSize": "24px",
+                "fontWeight": "500",
+                "lineHeight": "32px"
+              },
+              "body-md": {
+                "fontFamily": "Manrope",
+                "fontSize": "14px",
+                "fontWeight": "400",
+                "lineHeight": "20px"
+              },
+              "label-lg": {
+                "fontFamily": "Manrope",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "lineHeight": "20px",
+                "letterSpacing": "0.02em"
+              },
+              "title-md": {
+                "fontFamily": "Manrope",
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "lineHeight": "22px"
+              },
+              "display-lg-mobile": {
+                "fontFamily": "Playfair Display",
+                "fontSize": "32px",
+                "fontWeight": "600",
+                "lineHeight": "40px",
+                "letterSpacing": "-0.02em"
+              },
+              "display-lg": {
+                "fontFamily": "Playfair Display",
+                "fontSize": "48px",
+                "fontWeight": "600",
+                "lineHeight": "56px",
+                "letterSpacing": "-0.02em"
+              },
+              "headline-sm": {
+                "fontFamily": "Playfair Display",
+                "fontSize": "20px",
+                "fontWeight": "500",
+                "lineHeight": "28px"
+              },
+              "title-lg": {
+                "fontFamily": "Manrope",
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+              }
+            },
+            "spacing": {
+              "space-lg": "1.5rem",
+              "space-md": "1rem",
+              "space-sm": "0.5rem",
+              "margin": "1.25rem",
+              "space-xs": "0.25rem",
+              "space-xl": "2rem",
+              "gutter": "1rem"
+            },
+            "headlineFontFamily": "Playfair Display",
+            "bodyFontFamily": "Manrope",
+            "labelFontFamily": "Manrope"
+          }
+        },
+        "version": "2"
+      }
+    },
+    {
+      "id": "dbec1ddf805e4b439d53a20cb5bdb78d",
+      "name": "projects/12634892834737080678/screens/dbec1ddf805e4b439d53a20cb5bdb78d",
+      "title": "DECOR HANDICRAFT \u2014 Desktop Homepage (1440px)",
+      "deviceType": "DESKTOP",
+      "width": "2560",
+      "height": "13926",
+      "theme": {
+        "colorMode": "DARK",
+        "font": "PLAYFAIR_DISPLAY",
+        "roundness": "ROUND_EIGHT",
+        "customColor": "#c9a96e",
+        "headlineFont": "PLAYFAIR_DISPLAY",
+        "bodyFont": "MANROPE",
+        "labelFont": "MANROPE",
+        "namedColors": {
+          "inverse_primary": "#745a27",
+          "on_primary_fixed_variant": "#5a4312",
+          "on_background": "#e5e2e1",
+          "on_secondary_fixed": "#2e1500",
+          "on_error": "#690005",
+          "surface_container_high": "#2a2a2a",
+          "on_surface_variant": "#d0c5b5",
+          "primary_fixed": "#ffdea4",
+          "tertiary": "#cec8c0",
+          "secondary": "#ffb77b",
+          "tertiary_container": "#b2ada5",
+          "secondary_fixed_dim": "#ffb77b",
+          "surface": "#131313",
+          "on_tertiary_fixed": "#1d1b16",
+          "on_tertiary": "#32302a",
+          "surface_dim": "#131313",
+          "on_error_container": "#ffdad6",
+          "on_primary_fixed": "#261900",
+          "secondary_container": "#7a4100",
+          "tertiary_fixed_dim": "#cbc6bd",
+          "surface_tint": "#e4c285",
+          "inverse_on_surface": "#313030",
+          "on_primary": "#412d00",
+          "error": "#ffb4ab",
+          "surface_container_low": "#1c1b1b",
+          "inverse_surface": "#e5e2e1",
+          "surface_container_lowest": "#0e0e0e",
+          "primary_container": "#c9a96e",
+          "tertiary_fixed": "#e7e2d9",
+          "on_tertiary_fixed_variant": "#494640",
+          "primary_fixed_dim": "#e4c285",
+          "surface_bright": "#3a3939",
+          "error_container": "#93000a",
+          "surface_container": "#201f1f",
+          "on_surface": "#e5e2e1",
+          "secondary_fixed": "#ffdcc2",
+          "on_tertiary_container": "#44413b",
+          "outline_variant": "#4d463a",
+          "on_secondary": "#4d2700",
+          "on_primary_container": "#543d0c",
+          "surface_variant": "#353534",
+          "surface_container_highest": "#353534",
+          "primary": "#e6c487",
+          "outline": "#998f81",
+          "on_secondary_fixed_variant": "#6d3a00",
+          "background": "#131313",
+          "on_secondary_container": "#ffb270"
+        },
+        "colorVariant": "FIDELITY",
+        "overridePrimaryColor": "#c9a96e",
+        "overrideSecondaryColor": "#b87333",
+        "overrideTertiaryColor": "#f5efe6",
+        "overrideNeutralColor": "#080808",
+        "spacingScale": 2,
+        "typography": {
+          "label-sm": {
+            "fontFamily": "Manrope",
+            "fontSize": "11px",
+            "fontWeight": "500",
+            "lineHeight": "14px",
+            "letterSpacing": "0.05em"
+          },
+          "headline-md": {
+            "fontFamily": "Playfair Display",
+            "fontSize": "24px",
+            "fontWeight": "500",
+            "lineHeight": "32px"
+          },
+          "title-md": {
+            "fontFamily": "Manrope",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "22px"
+          },
+          "display-lg-mobile": {
+            "fontFamily": "Playfair Display",
+            "fontSize": "32px",
+            "fontWeight": "600",
+            "lineHeight": "40px",
+            "letterSpacing": "-0.02em"
+          },
+          "body-md": {
+            "fontFamily": "Manrope",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20px"
+          },
+          "label-md": {
+            "fontFamily": "Manrope",
+            "fontSize": "12px",
+            "fontWeight": "500",
+            "lineHeight": "16px",
+            "letterSpacing": "0.04em"
+          },
+          "headline-lg": {
+            "fontFamily": "Playfair Display",
+            "fontSize": "32px",
+            "fontWeight": "500",
+            "lineHeight": "40px",
+            "letterSpacing": "-0.01em"
+          },
+          "body-lg": {
+            "fontFamily": "Manrope",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px"
+          },
+          "label-lg": {
+            "fontFamily": "Manrope",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "lineHeight": "20px",
+            "letterSpacing": "0.02em"
+          },
+          "display-lg": {
+            "fontFamily": "Playfair Display",
+            "fontSize": "48px",
+            "fontWeight": "600",
+            "lineHeight": "56px",
+            "letterSpacing": "-0.02em"
+          },
+          "title-lg": {
+            "fontFamily": "Manrope",
+            "fontSize": "18px",
+            "fontWeight": "600",
+            "lineHeight": "24px"
+          },
+          "headline-sm": {
+            "fontFamily": "Playfair Display",
+            "fontSize": "20px",
+            "fontWeight": "500",
+            "lineHeight": "28px"
+          }
+        },
+        "spacing": {
+          "space-lg": "1.5rem",
+          "space-xs": "0.25rem",
+          "margin": "1.25rem",
+          "space-xl": "2rem",
+          "gutter": "1rem",
+          "space-md": "1rem",
+          "space-sm": "0.5rem"
+        },
+        "headlineFontFamily": "Playfair Display",
+        "bodyFontFamily": "Manrope",
+        "labelFontFamily": "Manrope"
+      },
+      "designSystem": {
+        "name": "assets/17263626498505592417",
+        "designSystem": {
+          "displayName": "Decor Handicraft",
+          "styleGuidelines": "## Brand & Style\n\n**Decor Handicraft \u2014 Project Year 3000 Ultra** is a mobile-first, native luxury shopping experience for bespoke handcrafted decor. The aesthetic blends **Luxury Minimalism** with **Glassmorphism**, evoking quiet opulence, tactile warmth, and effortless exclusivity.\n\n- **Target Audience:** Discerning collectors and interior connoisseurs seeking artisanal, high-craft decor pieces.\n- **Experience Principles:** Frictionless browsing with zero total product counts, no customer login barriers, direct WhatsApp concierge (+917310646809), and seamless currency switching (USD `$` default with INR `\u20b9` toggle).\n\n## Layout & Spacing\n\nA **mobile-first fluid grid** designed for thumb-friendly, one-handed luxury browsing:\n\n- **Mobile (< 768px):** 4-column fluid grid with `16px` (`1rem`) gutters and `20px` (`1.25rem`) outer margins. Edge-to-edge swipeable product galleries break out of the margin for full-bleed immersion.\n- **Tablet & Desktop (>= 768px):** Expands to an 8-column or 12-column centered layout with generous breathing room (`2rem`+ section spacing) while preserving the native app feel.\n- **Bottom Clearance:** All scrollable views include sufficient bottom padding to clear the floating bottom dock.\n\n## Elevation & Depth\n\nDepth is conveyed through **Glassmorphism** and **Tonal Layering** rather than heavy drop shadows:\n\n- **Frosted Obsidian Glass:** Top navigation bars, floating bottom docks, and quick-action overlays use semi-transparent Obsidian Black (`rgba(8, 8, 8, 0.72)`) with `backdrop-filter: blur(20px)` and a subtle `1px` Champagne Gold or Graphite hairline border (`rgba(201, 169, 110, 0.16)`).\n- **Tonal Surfaces:** Cards and bottom sheets step up from Obsidian Black (`#080808`) to Graphite Charcoal (`#292725`) for clear visual separation.\n\n## Components\n\n- **Floating Bottom Dock:** Frosted obsidian glass pill anchored above the safe area, housing core navigation and the WhatsApp Concierge quick-action.\n- **Swipeable Edge-to-Edge Galleries:** Full-bleed horizontal carousels with subtle Champagne Gold pagination indicators and zero clutter.\n- **Thumb-Friendly Bottom Sheets:** Used for currency switching (USD `$` / INR `\u20b9`), product inquiries, and filter selections, featuring a subtle drag handle and Graphite Charcoal (`#292725`) surface.\n- **Buttons:** Primary actions use Royal Champagne Gold (`#C9A96E`) fill with Obsidian Black (`#080808`) text; secondary actions use frosted glass with a `1px` Champagne Gold outline.\n- **Cards:** Minimalist product cards with high-resolution imagery, `Playfair Display` title, and `Manrope` tabular price\u2014omitting total product counts or login prompts.\n- **Chips & Toggles:** Compact pill toggles for currency (`$ USD` / `\u20b9 INR`) and category filtering, highlighted with Champagne Gold when active.",
+          "theme": {
+            "colorMode": "DARK",
+            "font": "PLAYFAIR_DISPLAY",
+            "roundness": "ROUND_EIGHT",
+            "customColor": "#c9a96e",
+            "headlineFont": "PLAYFAIR_DISPLAY",
+            "bodyFont": "MANROPE",
+            "labelFont": "MANROPE",
+            "namedColors": {
+              "on_tertiary_container": "#44413b",
+              "on_secondary_fixed_variant": "#6d3a00",
+              "on_primary_fixed_variant": "#5a4312",
+              "on_tertiary_fixed": "#1d1b16",
+              "on_primary": "#412d00",
+              "outline": "#998f81",
+              "primary": "#e6c487",
+              "surface_tint": "#e4c285",
+              "surface_container_highest": "#353534",
+              "inverse_primary": "#745a27",
+              "on_secondary_container": "#ffb270",
+              "on_primary_fixed": "#261900",
+              "on_tertiary_fixed_variant": "#494640",
+              "error": "#ffb4ab",
+              "surface_variant": "#353534",
+              "surface_container_high": "#2a2a2a",
+              "tertiary": "#cec8c0",
+              "secondary_fixed_dim": "#ffb77b",
+              "surface_container_lowest": "#0e0e0e",
+              "background": "#131313",
+              "on_background": "#e5e2e1",
+              "inverse_on_surface": "#313030",
+              "on_error": "#690005",
+              "tertiary_fixed_dim": "#cbc6bd",
+              "on_error_container": "#ffdad6",
+              "primary_fixed": "#ffdea4",
+              "inverse_surface": "#e5e2e1",
+              "on_surface": "#e5e2e1",
+              "primary_fixed_dim": "#e4c285",
+              "tertiary_container": "#b2ada5",
+              "tertiary_fixed": "#e7e2d9",
+              "surface_container_low": "#1c1b1b",
+              "secondary": "#ffb77b",
+              "on_secondary": "#4d2700",
+              "primary_container": "#c9a96e",
+              "on_surface_variant": "#d0c5b5",
+              "surface_bright": "#3a3939",
+              "error_container": "#93000a",
+              "on_secondary_fixed": "#2e1500",
+              "on_primary_container": "#543d0c",
+              "surface_dim": "#131313",
+              "secondary_fixed": "#ffdcc2",
+              "surface_container": "#201f1f",
+              "surface": "#131313",
+              "outline_variant": "#4d463a",
+              "secondary_container": "#7a4100",
+              "on_tertiary": "#32302a"
+            },
+            "colorVariant": "FIDELITY",
+            "overridePrimaryColor": "#c9a96e",
+            "overrideSecondaryColor": "#b87333",
+            "overrideTertiaryColor": "#f5efe6",
+            "overrideNeutralColor": "#080808",
+            "spacingScale": 2,
+            "typography": {
+              "label-sm": {
+                "fontFamily": "Manrope",
+                "fontSize": "11px",
+                "fontWeight": "500",
+                "lineHeight": "14px",
+                "letterSpacing": "0.05em"
+              },
+              "label-md": {
+                "fontFamily": "Manrope",
+                "fontSize": "12px",
+                "fontWeight": "500",
+                "lineHeight": "16px",
+                "letterSpacing": "0.04em"
+              },
+              "headline-sm": {
+                "fontFamily": "Playfair Display",
+                "fontSize": "20px",
+                "fontWeight": "500",
+                "lineHeight": "28px"
+              },
+              "title-md": {
+                "fontFamily": "Manrope",
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "lineHeight": "22px"
+              },
+              "display-lg": {
+                "fontFamily": "Playfair Display",
+                "fontSize": "48px",
+                "fontWeight": "600",
+                "lineHeight": "56px",
+                "letterSpacing": "-0.02em"
+              },
+              "body-lg": {
+                "fontFamily": "Manrope",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px"
+              },
+              "display-lg-mobile": {
+                "fontFamily": "Playfair Display",
+                "fontSize": "32px",
+                "fontWeight": "600",
+                "lineHeight": "40px",
+                "letterSpacing": "-0.02em"
+              },
+              "title-lg": {
+                "fontFamily": "Manrope",
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+              },
+              "headline-md": {
+                "fontFamily": "Playfair Display",
+                "fontSize": "24px",
+                "fontWeight": "500",
+                "lineHeight": "32px"
+              },
+              "label-lg": {
+                "fontFamily": "Manrope",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "lineHeight": "20px",
+                "letterSpacing": "0.02em"
+              },
+              "body-md": {
+                "fontFamily": "Manrope",
+                "fontSize": "14px",
+                "fontWeight": "400",
+                "lineHeight": "20px"
+              },
+              "headline-lg": {
+                "fontFamily": "Playfair Display",
+                "fontSize": "32px",
+                "fontWeight": "500",
+                "lineHeight": "40px",
+                "letterSpacing": "-0.01em"
+              }
+            },
+            "spacing": {
+              "space-xl": "2rem",
+              "space-md": "1rem",
+              "space-sm": "0.5rem",
+              "margin": "1.25rem",
+              "gutter": "1rem",
+              "space-lg": "1.5rem",
+              "space-xs": "0.25rem"
+            },
+            "headlineFontFamily": "Playfair Display",
+            "bodyFontFamily": "Manrope",
+            "labelFontFamily": "Manrope"
+          }
+        },
+        "version": "2"
+      }
+    },
+    {
+      "id": "04018396039f43409fab5c74b189ed9a",
+      "name": "projects/12634892834737080678/screens/04018396039f43409fab5c74b189ed9a",
+      "title": "DECOR HANDICRAFT \u2014 Aurelia Pedestal Bowl PDP (Mobile)",
+      "deviceType": "MOBILE",
+      "width": "780",
+      "height": "3940",
+      "theme": {
+        "colorMode": "DARK",
+        "font": "PLAYFAIR_DISPLAY",
+        "roundness": "ROUND_EIGHT",
+        "customColor": "#c9a96e",
+        "headlineFont": "PLAYFAIR_DISPLAY",
+        "bodyFont": "MANROPE",
+        "labelFont": "MANROPE",
+        "namedColors": {
+          "on_primary_fixed": "#261900",
+          "secondary_fixed_dim": "#ffb77b",
+          "tertiary_fixed": "#e7e2d9",
+          "on_surface_variant": "#d0c5b5",
+          "on_tertiary_fixed": "#1d1b16",
+          "tertiary_fixed_dim": "#cbc6bd",
+          "on_tertiary": "#32302a",
+          "primary_container": "#c9a96e",
+          "on_secondary_fixed_variant": "#6d3a00",
+          "on_secondary_fixed": "#2e1500",
+          "inverse_surface": "#e5e2e1",
+          "on_tertiary_container": "#44413b",
+          "inverse_on_surface": "#313030",
+          "error": "#ffb4ab",
+          "primary_fixed_dim": "#e4c285",
+          "outline": "#998f81",
+          "surface_container_low": "#1c1b1b",
+          "secondary": "#ffb77b",
+          "primary_fixed": "#ffdea4",
+          "surface_variant": "#353534",
+          "on_primary_fixed_variant": "#5a4312",
+          "surface_container_highest": "#353534",
+          "tertiary": "#cec8c0",
+          "on_error_container": "#ffdad6",
+          "on_error": "#690005",
+          "surface_dim": "#131313",
+          "surface": "#131313",
+          "surface_container": "#201f1f",
+          "on_primary": "#412d00",
+          "surface_container_lowest": "#0e0e0e",
+          "surface_tint": "#e4c285",
+          "on_tertiary_fixed_variant": "#494640",
+          "on_secondary": "#4d2700",
+          "on_secondary_container": "#ffb270",
+          "error_container": "#93000a",
+          "surface_bright": "#3a3939",
+          "on_surface": "#e5e2e1",
+          "tertiary_container": "#b2ada5",
+          "secondary_container": "#7a4100",
+          "on_background": "#e5e2e1",
+          "background": "#131313",
+          "outline_variant": "#4d463a",
+          "inverse_primary": "#745a27",
+          "primary": "#e6c487",
+          "on_primary_container": "#543d0c",
+          "surface_container_high": "#2a2a2a",
+          "secondary_fixed": "#ffdcc2"
+        },
+        "colorVariant": "FIDELITY",
+        "overridePrimaryColor": "#c9a96e",
+        "overrideSecondaryColor": "#b87333",
+        "overrideTertiaryColor": "#f5efe6",
+        "overrideNeutralColor": "#080808",
+        "spacingScale": 2,
+        "typography": {
+          "display-lg-mobile": {
+            "fontFamily": "Playfair Display",
+            "fontSize": "32px",
+            "fontWeight": "600",
+            "lineHeight": "40px",
+            "letterSpacing": "-0.02em"
+          },
+          "body-md": {
+            "fontFamily": "Manrope",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20px"
+          },
+          "headline-lg": {
+            "fontFamily": "Playfair Display",
+            "fontSize": "32px",
+            "fontWeight": "500",
+            "lineHeight": "40px",
+            "letterSpacing": "-0.01em"
+          },
+          "label-sm": {
+            "fontFamily": "Manrope",
+            "fontSize": "11px",
+            "fontWeight": "500",
+            "lineHeight": "14px",
+            "letterSpacing": "0.05em"
+          },
+          "headline-sm": {
+            "fontFamily": "Playfair Display",
+            "fontSize": "20px",
+            "fontWeight": "500",
+            "lineHeight": "28px"
+          },
+          "label-lg": {
+            "fontFamily": "Manrope",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "lineHeight": "20px",
+            "letterSpacing": "0.02em"
+          },
+          "title-md": {
+            "fontFamily": "Manrope",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "22px"
+          },
+          "label-md": {
+            "fontFamily": "Manrope",
+            "fontSize": "12px",
+            "fontWeight": "500",
+            "lineHeight": "16px",
+            "letterSpacing": "0.04em"
+          },
+          "title-lg": {
+            "fontFamily": "Manrope",
+            "fontSize": "18px",
+            "fontWeight": "600",
+            "lineHeight": "24px"
+          },
+          "body-lg": {
+            "fontFamily": "Manrope",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "24px"
+          },
+          "display-lg": {
+            "fontFamily": "Playfair Display",
+            "fontSize": "48px",
+            "fontWeight": "600",
+            "lineHeight": "56px",
+            "letterSpacing": "-0.02em"
+          },
+          "headline-md": {
+            "fontFamily": "Playfair Display",
+            "fontSize": "24px",
+            "fontWeight": "500",
+            "lineHeight": "32px"
+          }
+        },
+        "spacing": {
+          "space-xl": "2rem",
+          "space-xs": "0.25rem",
+          "gutter": "1rem",
+          "margin": "1.25rem",
+          "space-md": "1rem",
+          "space-sm": "0.5rem",
+          "space-lg": "1.5rem"
+        },
+        "headlineFontFamily": "Playfair Display",
+        "bodyFontFamily": "Manrope",
+        "labelFontFamily": "Manrope"
+      },
+      "designSystem": {
+        "name": "assets/17263626498505592417",
+        "designSystem": {
+          "displayName": "Decor Handicraft",
+          "styleGuidelines": "## Brand & Style\n\n**Decor Handicraft \u2014 Project Year 3000 Ultra** is a mobile-first, native luxury shopping experience for bespoke handcrafted decor. The aesthetic blends **Luxury Minimalism** with **Glassmorphism**, evoking quiet opulence, tactile warmth, and effortless exclusivity.\n\n- **Target Audience:** Discerning collectors and interior connoisseurs seeking artisanal, high-craft decor pieces.\n- **Experience Principles:** Frictionless browsing with zero total product counts, no customer login barriers, direct WhatsApp concierge (+917310646809), and seamless currency switching (USD `$` default with INR `\u20b9` toggle).\n\n## Layout & Spacing\n\nA **mobile-first fluid grid** designed for thumb-friendly, one-handed luxury browsing:\n\n- **Mobile (< 768px):** 4-column fluid grid with `16px` (`1rem`) gutters and `20px` (`1.25rem`) outer margins. Edge-to-edge swipeable product galleries break out of the margin for full-bleed immersion.\n- **Tablet & Desktop (>= 768px):** Expands to an 8-column or 12-column centered layout with generous breathing room (`2rem`+ section spacing) while preserving the native app feel.\n- **Bottom Clearance:** All scrollable views include sufficient bottom padding to clear the floating bottom dock.\n\n## Elevation & Depth\n\nDepth is conveyed through **Glassmorphism** and **Tonal Layering** rather than heavy drop shadows:\n\n- **Frosted Obsidian Glass:** Top navigation bars, floating bottom docks, and quick-action overlays use semi-transparent Obsidian Black (`rgba(8, 8, 8, 0.72)`) with `backdrop-filter: blur(20px)` and a subtle `1px` Champagne Gold or Graphite hairline border (`rgba(201, 169, 110, 0.16)`).\n- **Tonal Surfaces:** Cards and bottom sheets step up from Obsidian Black (`#080808`) to Graphite Charcoal (`#292725`) for clear visual separation.\n\n## Components\n\n- **Floating Bottom Dock:** Frosted obsidian glass pill anchored above the safe area, housing core navigation and the WhatsApp Concierge quick-action.\n- **Swipeable Edge-to-Edge Galleries:** Full-bleed horizontal carousels with subtle Champagne Gold pagination indicators and zero clutter.\n- **Thumb-Friendly Bottom Sheets:** Used for currency switching (USD `$` / INR `\u20b9`), product inquiries, and filter selections, featuring a subtle drag handle and Graphite Charcoal (`#292725`) surface.\n- **Buttons:** Primary actions use Royal Champagne Gold (`#C9A96E`) fill with Obsidian Black (`#080808`) text; secondary actions use frosted glass with a `1px` Champagne Gold outline.\n- **Cards:** Minimalist product cards with high-resolution imagery, `Playfair Display` title, and `Manrope` tabular price\u2014omitting total product counts or login prompts.\n- **Chips & Toggles:** Compact pill toggles for currency (`$ USD` / `\u20b9 INR`) and category filtering, highlighted with Champagne Gold when active.",
+          "theme": {
+            "colorMode": "DARK",
+            "font": "PLAYFAIR_DISPLAY",
+            "roundness": "ROUND_EIGHT",
+            "customColor": "#c9a96e",
+            "headlineFont": "PLAYFAIR_DISPLAY",
+            "bodyFont": "MANROPE",
+            "labelFont": "MANROPE",
+            "namedColors": {
+              "on_error_container": "#ffdad6",
+              "error_container": "#93000a",
+              "surface_dim": "#131313",
+              "surface_container_low": "#1c1b1b",
+              "surface_tint": "#e4c285",
+              "secondary_fixed": "#ffdcc2",
+              "on_secondary": "#4d2700",
+              "outline_variant": "#4d463a",
+              "on_primary": "#412d00",
+              "inverse_primary": "#745a27",
+              "error": "#ffb4ab",
+              "surface_container": "#201f1f",
+              "secondary_fixed_dim": "#ffb77b",
+              "on_tertiary_container": "#44413b",
+              "surface_variant": "#353534",
+              "on_surface": "#e5e2e1",
+              "secondary": "#ffb77b",
+              "tertiary_fixed": "#e7e2d9",
+              "on_secondary_fixed_variant": "#6d3a00",
+              "background": "#131313",
+              "outline": "#998f81",
+              "tertiary_container": "#b2ada5",
+              "tertiary_fixed_dim": "#cbc6bd",
+              "tertiary": "#cec8c0",
+              "on_tertiary_fixed": "#1d1b16",
+              "on_tertiary": "#32302a",
+              "on_error": "#690005",
+              "on_secondary_fixed": "#2e1500",
+              "on_secondary_container": "#ffb270",
+              "inverse_surface": "#e5e2e1",
+              "surface_bright": "#3a3939",
+              "surface": "#131313",
+              "surface_container_high": "#2a2a2a",
+              "primary_fixed": "#ffdea4",
+              "on_tertiary_fixed_variant": "#494640",
+              "primary_container": "#c9a96e",
+              "on_surface_variant": "#d0c5b5",
+              "on_primary_fixed": "#261900",
+              "on_background": "#e5e2e1",
+              "on_primary_container": "#543d0c",
+              "on_primary_fixed_variant": "#5a4312",
+              "primary_fixed_dim": "#e4c285",
+              "surface_container_highest": "#353534",
+              "secondary_container": "#7a4100",
+              "surface_container_lowest": "#0e0e0e",
+              "inverse_on_surface": "#313030",
+              "primary": "#e6c487"
+            },
+            "colorVariant": "FIDELITY",
+            "overridePrimaryColor": "#c9a96e",
+            "overrideSecondaryColor": "#b87333",
+            "overrideTertiaryColor": "#f5efe6",
+            "overrideNeutralColor": "#080808",
+            "spacingScale": 2,
+            "typography": {
+              "headline-lg": {
+                "fontFamily": "Playfair Display",
+                "fontSize": "32px",
+                "fontWeight": "500",
+                "lineHeight": "40px",
+                "letterSpacing": "-0.01em"
+              },
+              "headline-sm": {
+                "fontFamily": "Playfair Display",
+                "fontSize": "20px",
+                "fontWeight": "500",
+                "lineHeight": "28px"
+              },
+              "label-md": {
+                "fontFamily": "Manrope",
+                "fontSize": "12px",
+                "fontWeight": "500",
+                "lineHeight": "16px",
+                "letterSpacing": "0.04em"
+              },
+              "title-md": {
+                "fontFamily": "Manrope",
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "lineHeight": "22px"
+              },
+              "title-lg": {
+                "fontFamily": "Manrope",
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+              },
+              "body-lg": {
+                "fontFamily": "Manrope",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px"
+              },
+              "label-sm": {
+                "fontFamily": "Manrope",
+                "fontSize": "11px",
+                "fontWeight": "500",
+                "lineHeight": "14px",
+                "letterSpacing": "0.05em"
+              },
+              "headline-md": {
+                "fontFamily": "Playfair Display",
+                "fontSize": "24px",
+                "fontWeight": "500",
+                "lineHeight": "32px"
+              },
+              "label-lg": {
+                "fontFamily": "Manrope",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "lineHeight": "20px",
+                "letterSpacing": "0.02em"
+              },
+              "display-lg-mobile": {
+                "fontFamily": "Playfair Display",
+                "fontSize": "32px",
+                "fontWeight": "600",
+                "lineHeight": "40px",
+                "letterSpacing": "-0.02em"
+              },
+              "display-lg": {
+                "fontFamily": "Playfair Display",
+                "fontSize": "48px",
+                "fontWeight": "600",
+                "lineHeight": "56px",
+                "letterSpacing": "-0.02em"
+              },
+              "body-md": {
+                "fontFamily": "Manrope",
+                "fontSize": "14px",
+                "fontWeight": "400",
+                "lineHeight": "20px"
+              }
+            },
+            "spacing": {
+              "space-sm": "0.5rem",
+              "space-md": "1rem",
+              "space-lg": "1.5rem",
+              "space-xs": "0.25rem",
+              "margin": "1.25rem",
+              "gutter": "1rem",
+              "space-xl": "2rem"
+            },
+            "headlineFontFamily": "Playfair Display",
+            "bodyFontFamily": "Manrope",
+            "labelFontFamily": "Manrope"
+          }
+        },
+        "version": "2"
+      }
+    }
+  ]
+}

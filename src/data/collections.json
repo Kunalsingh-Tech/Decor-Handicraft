@@ -1,0 +1,164 @@
+[
+  {
+    "slug": "brass-bowls",
+    "name": "Brass Bowls",
+    "tagline": "Hand-forged vessels of burnished resonance.",
+    "description": "Sculptural solid brass bowls shaped by hand-hammering, fluted turning, and warm champagne patination for tables and consoles.",
+    "materialFocus": "Solid Sand-Cast & Hammered Brass",
+    "heroImage": "/images/showcase/prod-brass-bowl.webp",
+    "verificationStatus": "staging-demonstration"
+  },
+  {
+    "slug": "brass-vases",
+    "name": "Brass Vases & Planters",
+    "tagline": "Architectural silhouettes cast in luminous metal.",
+    "description": "Elongated amphoras, ribbed cylinders, and low planters crafted in solid brass to anchor minimalist interiors.",
+    "materialFocus": "Spun & Sand-Cast Solid Brass",
+    "heroImage": "/images/showcase/prod-brass-vase.webp",
+    "verificationStatus": "staging-demonstration"
+  },
+  {
+    "slug": "decorative-trays",
+    "name": "Decorative Trays",
+    "tagline": "Horizon planes of hammered and brushed lustre.",
+    "description": "Architectural serving platters, vanity trays, and console plateaus finished with raised gallery rims and forged handles.",
+    "materialFocus": "Hammered Brass & Brushed Metal",
+    "heroImage": "/images/showcase/prod-decorative-tray.webp",
+    "verificationStatus": "staging-demonstration"
+  },
+  {
+    "slug": "resin-bowls",
+    "name": "Resin Décor & Bowls",
+    "tagline": "Pearl translucence veined with metallic shimmer.",
+    "description": "Hand-poured artisan resin bowls and sculptural dishes infused with gold-leaf suspension and warm mineral depth.",
+    "materialFocus": "Cast Mineral Resin & Gold Leaf",
+    "heroImage": "/images/showcase/prod-resin-bowl.webp",
+    "verificationStatus": "staging-demonstration"
+  },
+  {
+    "slug": "horn-mugs",
+    "name": "Horn Mugs & Accessories",
+    "tagline": "Naturally striated organic craft polished to satin.",
+    "description": "Responsibly sourced artisan horn mugs, tankards, and desk vessels finished with brass collar accents and smooth satin interiors.",
+    "materialFocus": "Polished Natural Horn & Brass Trim",
+    "heroImage": "/images/showcase/prod-kitchen-dining.webp",
+    "verificationStatus": "staging-demonstration"
+  },
+  {
+    "slug": "decorative-spoons",
+    "name": "Decorative Spoons & Cutlery",
+    "tagline": "Balanced ceremonial tableware forged by hand.",
+    "description": "Sculpted salad servers, tasting spoons, and gilded serving cutlery with hammered bowls and tapered ergonomic stems.",
+    "materialFocus": "Forged Brass & Stainless Steel Core",
+    "heroImage": "/images/showcase/prod-decorative-spoons.webp",
+    "verificationStatus": "staging-demonstration"
+  },
+  {
+    "slug": "candle-holders",
+    "name": "Candle Holders",
+    "tagline": "Architectural vessels engineered for warm glow.",
+    "description": "Tiered pillar tapers, fluted brass hurricanes, and sculptural votive holders casting warm amber light across modern rooms.",
+    "materialFocus": "Cast Brass & Brushed Metal",
+    "heroImage": "/images/showcase/prod-candle-holder.webp",
+    "verificationStatus": "staging-demonstration"
+  },
+  {
+    "slug": "metal-sculptures",
+    "name": "Metal Sculptures & Figurines",
+    "tagline": "Kinetic stillness cast in bronze, iron, and brass.",
+    "description": "Abstract orbital sculptures, monolithic forms, and artisan figurines mounted on dark stone and brushed brass plinths.",
+    "materialFocus": "Lost-Wax Cast Bronze & Brass",
+    "heroImage": "/images/showcase/prod-artisan-objects.webp",
+    "verificationStatus": "staging-demonstration"
+  },
+  {
+    "slug": "luxury-home-decor",
+    "name": "Luxury Home Décor",
+    "tagline": "Statement accents calibrated for gallery-grade living.",
+    "description": "Curated tabletop centerpieces, architectural bookends, and sculptural objects uniting warm metallurgy with serene restraint.",
+    "materialFocus": "Mixed Brass, Stone & Copper",
+    "heroImage": "/images/showcase/prod-gift-set.webp",
+    "verificationStatus": "staging-demonstration"
+  },
+  {
+    "slug": "table-accessories",
+    "name": "Table Décor & Accessories",
+    "tagline": "Tactile refinement for dining tables and private studies.",
+    "description": "Coaster sets, napkin rings, weighted paperweights, and sculptural salt cellars crafted to elevate everyday rituals.",
+    "materialFocus": "Brushed Copper & Champagne Brass",
+    "heroImage": "/images/showcase/prod-decorative-tray.webp",
+    "verificationStatus": "staging-demonstration"
+  },
+  {
+    "slug": "wall-decor",
+    "name": "Wall Décor",
+    "tagline": "Bas-relief metal geometry engineered to command walls.",
+    "description": "Concentric solar medallions, hand-chased metal wall reliefs, and modular brass wall plates with concealed architectural mounts.",
+    "materialFocus": "Repoussé Brass & Brushed Copper",
+    "heroImage": "/images/showcase/prod-wall-decor.webp",
+    "verificationStatus": "staging-demonstration"
+  },
+  {
+    "slug": "decorative-boxes",
+    "name": "Decorative Boxes & Organizers",
+    "tagline": "Precision-fitted keepsake chests and architectural caddies.",
+    "description": "Lidded brass treasure boxes, velvet-lined desk organizers, and walnut inlaid valet chests built with satisfying weight and proportion.",
+    "materialFocus": "Brass Inlay & Walnut Hardwood",
+    "heroImage": "/images/showcase/prod-decorative-box.webp",
+    "verificationStatus": "staging-demonstration"
+  },
+  {
+    "slug": "copper-handicrafts",
+    "name": "Copper Handicrafts",
+    "tagline": "Warm rose-amber metallurgy shaped by master hammers.",
+    "description": "Hand-raised pure copper pitchers, hammered vessels, and sculptural canisters glowing with brushed copper warmth.",
+    "materialFocus": "Hand-Raised Solid Copper",
+    "heroImage": "/images/showcase/prod-copper-pitcher.webp",
+    "verificationStatus": "staging-demonstration"
+  },
+  {
+    "slug": "antique-handicrafts",
+    "name": "Antique-Style Handicrafts",
+    "tagline": "Heirloom finishes carrying centuries of tactile character.",
+    "description": "Patina-aged vessels, heritage-inspired incense burners, and weathered bronze accents crafted in the spirit of royal Indian ateliers.",
+    "materialFocus": "Antiqued Bronze & Patinated Brass",
+    "heroImage": "/images/showcase/prod-antique-bowls.webp",
+    "verificationStatus": "staging-demonstration"
+  },
+  {
+    "slug": "kitchen-dining",
+    "name": "Kitchen & Dining Accessories",
+    "tagline": "Elevated culinary presentation in solid metal and horn.",
+    "description": "Hammered serving bowls, brass-accented condiment sets, wine chillers, and artisan barware designed for discerning hosts.",
+    "materialFocus": "Food-Safe Lined Brass & Copper",
+    "heroImage": "/images/showcase/prod-kitchen-dining.webp",
+    "verificationStatus": "staging-demonstration"
+  },
+  {
+    "slug": "gift-collections",
+    "name": "Premium Gift Collections",
+    "tagline": "Curated presentation editions for milestone occasions.",
+    "description": "Matched artisan ensembles presented in structured gift boxes — ideal for weddings, architectural housewarmings, and corporate gifting.",
+    "materialFocus": "Curated Brass, Copper & Horn Sets",
+    "heroImage": "/images/showcase/prod-gift-set.webp",
+    "verificationStatus": "staging-demonstration"
+  },
+  {
+    "slug": "artisan-objects",
+    "name": "Artisan Decorative Objects",
+    "tagline": "Singular sculptural curiosities for shelves and vitrines.",
+    "description": "Tactile spheres, stepped brass totems, and architectural desk artifacts designed to spark curiosity from every angle.",
+    "materialFocus": "Cast Brass, Bronze & Travertine",
+    "heroImage": "/images/showcase/prod-artisan-objects.webp",
+    "verificationStatus": "staging-demonstration"
+  },
+  {
+    "slug": "interior-accessories",
+    "name": "Luxury Interior Accessories",
+    "tagline": "Quiet architectural hardware for extraordinary spaces.",
+    "description": "Minimalist incense trays, sculptural door stops, console bowls, and ambient candle pedestals tailored for refined interiors.",
+    "materialFocus": "Brushed Brass, Resin & Steel",
+    "heroImage": "/images/showcase/prod-candle-holder.webp",
+    "verificationStatus": "staging-demonstration"
+  }
+]
